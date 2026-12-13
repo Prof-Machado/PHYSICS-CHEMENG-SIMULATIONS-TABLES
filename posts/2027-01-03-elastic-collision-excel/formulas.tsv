@@ -1,0 +1,15 @@
+Quantity	Cart 1	Cart 2	Unit
+Mass m	2	1	kg
+Velocity v	1.5	-0.5	m/s
+Position x0	0.5	3.5	m
+Cart length L	0.5		m
+Collision time	=(C4-B4-B5)/(B3-C3)		s
+Final velocity	=((B2-C2)*B3+2*C2*C3)/(B2+C2)	=((C2-B2)*C3+2*B2*B3)/(B2+C2)	m/s
+Momentum before	=SUMPRODUCT(B2:C2,B3:C3)		kg m/s
+Momentum after	=SUMPRODUCT(B2:C2,B7:C7)		kg m/s
+Energy before	=SUMPRODUCT(B2:C2,B3:C3^2)/2		J
+Energy after	=SUMPRODUCT(B2:C2,B7:C7^2)/2		J
+Time t	0		s
+Position x(t)	=B4+B3*MIN(t_now,tc)+B7*MAX(t_now-tc,0)	=C4+C3*MIN(t_now,tc)+C7*MAX(t_now-tc,0)	m
+Velocity v(t)	=IF(t_now<tc,B3,B7)	=IF(t_now<tc,C3,C7)	m/s
+Track height	0	0	

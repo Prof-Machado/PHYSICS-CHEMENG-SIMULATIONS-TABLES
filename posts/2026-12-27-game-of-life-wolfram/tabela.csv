@@ -1,0 +1,7 @@
+"Pattern","Cells","Period","Shift"
+"Block",4,1,"{0, 0}"
+"Blinker",3,2,"{0, 0}"
+"Toad",6,2,"{0, 0}"
+"Beacon",8,2,"{0, 0}"
+"Glider",5,4,"{1, 1}"
+"Spaceship",9,4,"{0, -2}"

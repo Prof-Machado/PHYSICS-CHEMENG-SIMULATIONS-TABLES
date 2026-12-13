@@ -1,0 +1,4 @@
+Quantity,Euler,Exact,Difference
+t max (min),3.0400,3.0543,-0.0143
+CB max (M),0.5446,0.5429,0.0017
+A+B+C (M),1.0000,1.0000,0.0000

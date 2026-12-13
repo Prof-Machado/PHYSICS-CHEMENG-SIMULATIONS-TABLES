@@ -1,0 +1,12 @@
+Parameter	Value	T (K)	330	345	360
+A (1/min)	10000000000	k (1/min)	=pre*EXP(-Ea/(Rg*D1))	=pre*EXP(-Ea/(Rg*E1))	=pre*EXP(-Ea/(Rg*F1))
+Ea (J/mol)	75000	X(t table)	=1-EXP(-D2*$B$6)	=1-EXP(-E2*$B$6)	=1-EXP(-F2*$B$6)
+R (J/mol K)	8.314	t90 (min)	=LN(10)/D2	=LN(10)/E2	=LN(10)/F2
+t plot	60	t (min)	=D1&" K"	=E1&" K"	=F1&" K"
+t table	30	0	=1-EXP(-D$2*$C6)	=1-EXP(-E$2*$C6)	=1-EXP(-F$2*$C6)
+		=C6+0.5	=1-EXP(-D$2*$C7)	=1-EXP(-E$2*$C7)	=1-EXP(-F$2*$C7)
+		=C7+0.5	=1-EXP(-D$2*$C8)	=1-EXP(-E$2*$C8)	=1-EXP(-F$2*$C8)
+		=C8+0.5	=1-EXP(-D$2*$C9)	=1-EXP(-E$2*$C9)	=1-EXP(-F$2*$C9)
+		=C9+0.5	=1-EXP(-D$2*$C10)	=1-EXP(-E$2*$C10)	=1-EXP(-F$2*$C10)
+		=C10+0.5	=1-EXP(-D$2*$C11)	=1-EXP(-E$2*$C11)	=1-EXP(-F$2*$C11)
+		=C11+0.5	=1-EXP(-D$2*$C12)	=1-EXP(-E$2*$C12)	=1-EXP(-F$2*$C12)

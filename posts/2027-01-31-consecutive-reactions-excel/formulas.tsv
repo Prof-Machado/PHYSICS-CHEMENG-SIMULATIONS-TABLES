@@ -1,0 +1,12 @@
+Parameter	Value	t (min)	CA (mol/L)	CB (mol/L)	CC (mol/L)
+CA0 (mol/L)	1	0	=B2	0	0
+kA (1/min)	0.5	=C2+h	=D2-kA*D2*h	=E2+(kA*D2-kB*E2)*h	=F2+kB*E2*h
+kB (1/min)	0.2	=C3+h	=D3-kA*D3*h	=E3+(kA*D3-kB*E3)*h	=F3+kB*E3*h
+h (min)	0.02	=C4+h	=D4-kA*D4*h	=E4+(kA*D4-kB*E4)*h	=F4+kB*E4*h
+t plot (min)	20	=C5+h	=D5-kA*D5*h	=E5+(kA*D5-kB*E5)*h	=F5+kB*E5*h
+CB max Euler	=MAX(E:E)	=C6+h	=D6-kA*D6*h	=E6+(kA*D6-kB*E6)*h	=F6+kB*E6*h
+tmax Euler	=INDEX(C:C,MATCH(B7,E:E,0))	=C7+h	=D7-kA*D7*h	=E7+(kA*D7-kB*E7)*h	=F7+kB*E7*h
+CB max exact	=B2*(kA/kB)^(kB/(kB-kA))	=C8+h	=D8-kA*D8*h	=E8+(kA*D8-kB*E8)*h	=F8+kB*E8*h
+tmax exact	=LN(kB/kA)/(kB-kA)	=C9+h	=D9-kA*D9*h	=E9+(kA*D9-kB*E9)*h	=F9+kB*E9*h
+Sum at 20 min	=SUM(D1002:F1002)	=C10+h	=D10-kA*D10*h	=E10+(kA*D10-kB*E10)*h	=F10+kB*E10*h
+		=C11+h	=D11-kA*D11*h	=E11+(kA*D11-kB*E11)*h	=F11+kB*E11*h
