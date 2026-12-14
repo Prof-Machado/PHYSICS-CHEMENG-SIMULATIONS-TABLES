@@ -55,10 +55,10 @@ MIT. See [LICENSE](LICENSE).
 
 | Topic | Repository | What it is |
 |---|---|---|
-| Site | [linkstree](https://github.com/Prof-Machado/linkstree) | LinkTree + Portfolio · OEFCI, ISS, KUBRIK |
-| LinkedIn posts | [math-physics-code-plots](https://github.com/Prof-Machado/math-physics-code-plots) | Short code + plot · Tue/Thu |
-| LinkedIn posts | [math-physics-js-animations](https://github.com/Prof-Machado/math-physics-js-animations) | HTML/CSS/JS animations · Sat |
-| LinkedIn posts | **physics-chemeng-simulations-tables** (this one) | Simulations + table · Sun |
+| Site | [LINKSTREE](https://github.com/Prof-Machado/linkstree) | LinkTree + Portfolio · OEFCI, ISS, KUBRIK |
+| LinkedIn posts | [MATH-PHYSICS-CODE-PLOTS](https://github.com/Prof-Machado/MATH-PHYSICS-CODE-PLOTS) | Short code + plot · Tue/Thu |
+| LinkedIn posts | [MATH-PHYSICS-JS-ANIMATIONS](https://github.com/Prof-Machado/MATH-PHYSICS-JS-ANIMATIONS) | HTML/CSS/JS animations · Sat |
+| LinkedIn posts | **PHYSICS-CHEMENG-SIMULATIONS-TABLES** (this one) | Simulations + table · Sun |
 | Computational physics and math | [OCTAVE_CODES-PHYSICS](https://github.com/Prof-Machado/OCTAVE_CODES-PHYSICS) | Numerical methods in Octave · UFPA |
 | Computational physics and math | [MATHEMATICA_CODES_FUNCTIONS](https://github.com/Prof-Machado/MATHEMATICA_CODES_FUNCTIONS) | Functions in Wolfram Mathematica |
 | HackaTruck MakerSpace | [Desafios-HackaTruck-MakerSpace](https://github.com/Prof-Machado/Desafios-HackaTruck-MakerSpace) | Swift lessons and challenges |
