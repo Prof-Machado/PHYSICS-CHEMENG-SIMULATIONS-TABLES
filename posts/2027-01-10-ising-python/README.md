@@ -1,8 +1,8 @@
 # 2D Ising model (Metropolis)
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2027-01-10 · Python*
+*2027-01-10 · Python*
 
-2D Ising model code in Python. The function 'metropolis(spins, temperature, sweeps)' flips spins by Monte Carlo, and the table summarizes the magnetization against Onsager's exact result.
+2D Ising model in Python. The function `metropolis(spins, temperature, sweeps)` flips spins by Monte Carlo, and the table summarizes the magnetization against Onsager's exact result.
 
 ![animacao](animacao.gif)
 

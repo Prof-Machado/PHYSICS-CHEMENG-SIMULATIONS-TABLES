@@ -1,8 +1,8 @@
 # Conway's Game of Life
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2026-12-27 · Wolfram Language*
+*2026-12-27 · Wolfram Language*
 
-Conway's Game of Life code in Wolfram Language. The function 'life[board, n]' evolves a grid for n generations, and the table summarizes the period and shift of six classic patterns.
+Conway's Game of Life in Wolfram Language. The function `life[board, n]` evolves a grid for n generations, and the table summarizes the period and shift of six classic patterns.
 
 ![animacao](animacao.gif)
 

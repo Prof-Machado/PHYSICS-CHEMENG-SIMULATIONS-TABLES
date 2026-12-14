@@ -1,8 +1,8 @@
 # Vibrating string: standing waves
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2026-12-13 · Python*
+*2026-12-13 · Python*
 
-Vibrating string code in Python. The function 'plucked_string(length, speed, pluck, nx, duration)' solves the wave equation, and the table summarizes the mode frequencies against f_n = nv/2L.
+Vibrating string in Python. The function `plucked_string(length, speed, pluck, nx, duration)` solves the wave equation, and the table summarizes the mode frequencies against f_n = nv/2L.
 
 ![animacao](animacao.gif)
 

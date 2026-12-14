@@ -1,8 +1,8 @@
 # Doppler effect wavefronts
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2027-02-14 · MATLAB*
+*2027-02-14 · MATLAB*
 
-Doppler effect code in MATLAB. The function 'wavefronts(c, v, f, t, count)' tracks the wavefronts of a moving source, and the table summarizes the frequencies ahead and behind vs f c/(c∓v).
+Doppler effect in MATLAB. The function `wavefronts(c, v, f, t, count)` tracks the wavefronts of a moving source, and the table summarizes the frequencies ahead and behind vs f c/(c∓v).
 
 ![animacao](animacao.gif)
 

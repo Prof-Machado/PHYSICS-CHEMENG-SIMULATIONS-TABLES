@@ -1,8 +1,8 @@
 # Catenary vs. parabola
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2027-02-21 · Wolfram Language*
+*2027-02-21 · Wolfram Language*
 
-Hanging chain code in Wolfram Language. The function 'catenary[span, length]' finds the shape of a chain hung between two supports, and the table summarizes its sag and gap from a parabola.
+Hanging chain in Wolfram Language. The function `catenary[span, length]` finds the shape of a chain hung between two supports, and the table summarizes its sag and gap from a parabola.
 
 ![animacao](animacao.gif)
 

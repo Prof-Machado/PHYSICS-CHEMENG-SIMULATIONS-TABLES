@@ -1,8 +1,8 @@
 # Batch reactor with Arrhenius kinetics
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2027-02-28 · Excel*
+*2027-02-28 · Excel*
 
-Batch reactor calculation in Excel. The formula 'pre*EXP(-Ea/(Rg*D1))' gives the Arrhenius rate constant at each temperature, and the table summarizes k(T), conversion at 30 min and t90.
+Batch reactor in Excel. The formula `pre*EXP(-Ea/(Rg*D1))` gives the Arrhenius rate constant at each temperature, and the table summarizes k(T), conversion at 30 min and t90.
 
 ![animacao](animacao.gif)
 

@@ -1,8 +1,8 @@
 # Consecutive reactions A → B → C
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2027-01-31 · Excel*
+*2027-01-31 · Excel*
 
-Consecutive reactions calculation in Excel. The formula 'E2+(kA*D2-kB*E2)*h' steps the intermediate B by Euler's method, and the table summarizes its peak against the exact result.
+Consecutive reactions in Excel. The formula `E2+(kA*D2-kB*E2)*h` steps the intermediate B by Euler's method, and the table summarizes its peak against the exact result.
 
 ![animacao](animacao.gif)
 

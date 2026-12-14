@@ -8,13 +8,10 @@
 <img src="https://img.shields.io/badge/Chemical-Engineering-1E90FF?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Python-NumPy-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/MATLAB-Numerics-E16737?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Posts-Sunday-0A66C2?style=for-the-badge&logo=linkedin" />
 </p>
 
 
-Longer worked simulations in physics, math and chemical engineering in Python, MATLAB, Wolfram Language and Excel, each with an animation and a results table. One folder per LinkedIn post.
-
-New posts on Sundays. Each folder has the runnable code, the images it produces and a README with how to run it.
+Simulations in physics, mathematics and chemical engineering in Python, MATLAB, Wolfram Language and Excel. Each folder contains the code, an animation and a results table.
 
 Author: Manuela Yasmin Menezes Machado · [LinkedIn](https://www.linkedin.com/in/profmachado/)
 
@@ -41,10 +38,6 @@ Author: Manuela Yasmin Menezes Machado · [LinkedIn](https://www.linkedin.com/in
 
 Depends on the post: Python 3.10+ (`pip install -r requirements.txt`), MATLAB R2023b or later (base MATLAB), Wolfram Language (`wolframscript` or Mathematica), or Excel 365.
 
-## Adding a post
-
-Create `posts/YYYY-MM-DD-topic-tool/` with the code, images and a `README.md` whose first line is `# Title`, then run `python tools/build_index.py`.
-
 ## License
 
 MIT. See [LICENSE](LICENSE).
@@ -53,13 +46,14 @@ MIT. See [LICENSE](LICENSE).
 
 ## Repositories
 
-| Topic | Repository | What it is |
+| Area | Repository | Description |
 |---|---|---|
-| Site | [LINKSTREE](https://github.com/Prof-Machado/linkstree) | LinkTree + Portfolio · OEFCI, ISS, KUBRIK |
-| LinkedIn posts | [MATH-PHYSICS-CODE-PLOTS](https://github.com/Prof-Machado/MATH-PHYSICS-CODE-PLOTS) | Short code + plot · Tue/Thu |
-| LinkedIn posts | [MATH-PHYSICS-JS-ANIMATIONS](https://github.com/Prof-Machado/MATH-PHYSICS-JS-ANIMATIONS) | HTML/CSS/JS animations · Sat |
-| LinkedIn posts | **PHYSICS-CHEMENG-SIMULATIONS-TABLES** (this one) | Simulations + table · Sun |
-| Computational physics and math | [OCTAVE_CODES-PHYSICS](https://github.com/Prof-Machado/OCTAVE_CODES-PHYSICS) | Numerical methods in Octave · UFPA |
-| Computational physics and math | [MATHEMATICA_CODES_FUNCTIONS](https://github.com/Prof-Machado/MATHEMATICA_CODES_FUNCTIONS) | Functions in Wolfram Mathematica |
-| HackaTruck MakerSpace | [Desafios-HackaTruck-MakerSpace](https://github.com/Prof-Machado/Desafios-HackaTruck-MakerSpace) | Swift lessons and challenges |
-| HackaTruck MakerSpace | [Hacka.Nutri](https://github.com/Prof-Machado/Hacka.Nutri) | Health app · Swift, AI, IoT |
+| Site and portfolio | [LINKSTREE](https://github.com/Prof-Machado/linkstree) | Personal site with the OEFCI, ISS and KUBRIK projects |
+| Basic physics | [MOYSES-FISICA-1](https://github.com/Prof-Machado/MOYSES-FISICA-1) | Solutions to Curso de Física Básica 1 (Mechanics) |
+| Math and physics | [MATH-PHYSICS-CODE-PLOTS](https://github.com/Prof-Machado/MATH-PHYSICS-CODE-PLOTS) | Problems solved with code and plots |
+| Math and physics | [MATH-PHYSICS-JS-ANIMATIONS](https://github.com/Prof-Machado/MATH-PHYSICS-JS-ANIMATIONS) | Animations in HTML, CSS and JavaScript |
+| Physics and chemical engineering | **PHYSICS-CHEMENG-SIMULATIONS-TABLES** (this one) | Simulations with animation and results table |
+| Computational physics | [OCTAVE_CODES-PHYSICS](https://github.com/Prof-Machado/OCTAVE_CODES-PHYSICS) | Numerical methods in Octave |
+| Computational physics | [MATHEMATICA_CODES_FUNCTIONS](https://github.com/Prof-Machado/MATHEMATICA_CODES_FUNCTIONS) | Functions in Wolfram Mathematica |
+| HackaTruck MakerSpace | [Desafios-HackaTruck-MakerSpace](https://github.com/Prof-Machado/Desafios-HackaTruck-MakerSpace) | Lessons and challenges in Swift |
+| HackaTruck MakerSpace | [Hacka.Nutri](https://github.com/Prof-Machado/Hacka.Nutri) | Health app in Swift |

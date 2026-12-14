@@ -1,8 +1,8 @@
 # Two-source wave interference
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2027-01-17 · MATLAB*
+*2027-01-17 · MATLAB*
 
-Two-source wave interference code in MATLAB. The function 'twoSourceField(d, lambda, x, y, t)' adds the waves of two point sources, and the table summarizes bright fringe angles vs d sinθ = mλ.
+Two-source wave interference in MATLAB. The function `twoSourceField(d, lambda, x, y, t)` adds the waves of two point sources, and the table summarizes bright fringe angles vs d sinθ = mλ.
 
 ![animacao](animacao.gif)
 

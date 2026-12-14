@@ -1,8 +1,8 @@
 # Elastic collision of two carts
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2027-01-03 · Excel*
+*2027-01-03 · Excel*
 
-Elastic collision calculation in Excel. The formula '((m1-m2)*v1+2*m2*v2)/(m1+m2)' gives each cart's velocity after impact, and the table summarizes the conserved momentum and kinetic energy.
+Elastic collision in Excel. The formula `((m1-m2)*v1+2*m2*v2)/(m1+m2)` gives each cart's velocity after impact, and the table summarizes the conserved momentum and kinetic energy.
 
 ![animacao](animacao.gif)
 

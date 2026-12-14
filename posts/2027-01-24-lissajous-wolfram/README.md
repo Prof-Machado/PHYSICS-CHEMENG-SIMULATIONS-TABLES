@@ -1,8 +1,8 @@
 # Lissajous figures
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2027-01-24 · Wolfram Language*
+*2027-01-24 · Wolfram Language*
 
-Lissajous figures code in Wolfram Language. The function 'lissajous[a, b, delta]' traces two sine waves of frequency ratio a:b, and the table summarizes the period and lobes of each ratio.
+Lissajous figures in Wolfram Language. The function `lissajous[a, b, delta]` traces two sine waves of frequency ratio a:b, and the table summarizes the period and lobes of each ratio.
 
 ![animacao](animacao.gif)
 

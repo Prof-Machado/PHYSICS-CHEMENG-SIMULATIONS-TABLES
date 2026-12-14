@@ -1,8 +1,8 @@
 # Coupled spring–mass chain: normal modes
 
-*[LinkedIn](https://www.linkedin.com/in/profmachado/) post · 2026-12-20 · MATLAB*
+*2026-12-20 · MATLAB*
 
-Spring-mass chain code in MATLAB. The function 'normalModes(N, k, m)' finds the normal modes of N masses between walls, and the table summarizes the frequencies vs 2ω0 sin(nπ/(2(N+1))).
+Spring-mass chain in MATLAB. The function `normalModes(N, k, m)` finds the normal modes of N masses between walls, and the table summarizes the frequencies vs 2ω0 sin(nπ/(2(N+1))).
 
 ![animacao](animacao.gif)
 
