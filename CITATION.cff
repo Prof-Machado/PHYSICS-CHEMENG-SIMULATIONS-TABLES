@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Se este material foi útil, considere citá-lo."
+title: "Physics ChemEng Simulations Tables"
+authors:
+  - family-names: "Menezes Machado"
+    given-names: "Manuela Yasmin"
+    affiliation: "Universidade Federal do Pará (UFPA)"
+    orcid: "https://orcid.org/0009-0004-3837-438X"
+date-released: 2026-12-25
+license: MIT
+repository-code: "https://github.com/Prof-Machado/PHYSICS-CHEMENG-SIMULATIONS-TABLES"
