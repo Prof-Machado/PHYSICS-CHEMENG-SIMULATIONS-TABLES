@@ -34,6 +34,15 @@ Author: Manuela Yasmin Menezes Machado · [LinkedIn](https://www.linkedin.com/in
 | 2026-12-13 | [Vibrating string: standing waves](posts/2026-12-13-standing-waves-python/) | Python | <a href="posts/2026-12-13-standing-waves-python/"><img src="posts/2026-12-13-standing-waves-python/animacao.gif" width="180" alt="Vibrating string: standing waves"></a> |
 <!-- INDEX:END -->
 
+## Índice por tema
+
+| Tema | Posts |
+|---|---|
+| Ondas e oscilações | [standing-waves](posts/2026-12-13-standing-waves-python/), [normal-modes](posts/2026-12-20-normal-modes-matlab/), [interference](posts/2027-01-17-interference-matlab/), [lissajous](posts/2027-01-24-lissajous-wolfram/), [doppler](posts/2027-02-14-doppler-matlab/) |
+| Mecânica | [elastic-collision](posts/2027-01-03-elastic-collision-excel/), [catenary](posts/2027-02-21-catenary-wolfram/) |
+| Sistemas complexos e simulação | [game-of-life](posts/2026-12-27-game-of-life-wolfram/), [ising](posts/2027-01-10-ising-python/), [gradient-descent](posts/2027-02-07-gradient-descent-python/) |
+| Engenharia química | [consecutive-reactions](posts/2027-01-31-consecutive-reactions-excel/), [batch-reactor](posts/2027-02-28-batch-reactor-excel/) |
+
 ## Requirements
 
 Depends on the post: Python 3.10+ (`pip install -r requirements.txt`), MATLAB R2023b or later (base MATLAB), Wolfram Language (`wolframscript` or Mathematica), or Excel 365.
